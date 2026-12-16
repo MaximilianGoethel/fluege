@@ -86,4 +86,5 @@ const FLIGHTS = [
   { date: "2022-04-20", from: "IST", to: "MUC", who: "yaro" },
   { date: "2017-08-05", from: "MUC", to: "HAV", who: "yaro" },
   { date: "2017-08-26", from: "HAV", to: "MUC", who: "yaro" },
+  { date: "2027-01-02", from: "HKG", to: "DMK", who: "maxi" },
 ];
