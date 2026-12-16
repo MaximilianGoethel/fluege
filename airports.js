@@ -58,4 +58,5 @@ const AIRPORTS = {
   CDG: { city: "Paris", country: "Frankreich", lat: 49.01, lon: 2.55 },
   HAV: { city: "Havana", country: "Kuba", lat: 22.99, lon: -82.41 },
   DMK: { city: "Bangkok", country: "Thailand", lat: 13.91, lon: 100.61 },
+  DOH: { city: "Doha", country: "Katar", lat: 25.27, lon: 51.61 },
 };
