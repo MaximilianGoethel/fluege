@@ -57,4 +57,5 @@ const AIRPORTS = {
   YVR: { city: "Vancouver", country: "Kanada", lat: 49.19, lon: -123.18 },
   CDG: { city: "Paris", country: "Frankreich", lat: 49.01, lon: 2.55 },
   HAV: { city: "Havana", country: "Kuba", lat: 22.99, lon: -82.41 },
+  DMK: { city: "Bangkok", country: "Thailand", lat: 13.91, lon: 100.61 },
 };
